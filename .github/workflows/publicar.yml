@@ -1,7 +1,7 @@
 name: Publicar Reels programados
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "*/5 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -19,7 +19,7 @@ jobs:
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
-          IG_API_VERSION: "v25.0"
+          IG_API_VERSION: "v27.0"
           IG_GRAPH_HOST: "https://graph.facebook.com"
           LOOKAHEAD_MINUTES: "6"
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
